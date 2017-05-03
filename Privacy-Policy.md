@@ -7,7 +7,7 @@
 <p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at "Blacklist blocker", unless otherwise defined in this Privacy Policy.</p>
 
 <p><strong>Information Collection and Use</strong></p>
-<p>For a better experience while using my application, the application may require you to provide with certain personally identifiable information, including but not limited to contacts list and phone state. The information that is requested is retained on your device and is not collected by me in any way.</p>
+<p>For a better experience while using my application, the application may require you to provide with certain personally identifiable information, including but not limited to reading the contacts list, the messages list, the calls log and the phone state. The information that is requested is retained on your device and is not collected by me in any way.</p>
 <p>The application does use third party services that may collect information used to identify you.</p>
 
 <p><strong>Log Data</strong></p>
