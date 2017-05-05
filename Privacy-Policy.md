@@ -20,7 +20,7 @@
 <p>This application may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over, and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.</p>
 
 <p><strong>Children’s Privacy</strong></p>
-<p>This application does not address anyone under the age of 3. The application does not knowingly collect personal identifiable information from children under 3. In the case you discover that a child under 3 has provided the application with personal information, you should immediately delete this from the application. If you are a parent or guardian and you are aware that your child has provided the application with personal information, please remove the application from his/her device.</p>
+<p>This application has no age restrictions.</p>
 
 <p><strong>Changes to This Privacy Policy</strong></p>
 <p>I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.</p>
