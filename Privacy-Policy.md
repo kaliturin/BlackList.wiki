@@ -1,10 +1,10 @@
 <html>
 <body>
 <h2>Privacy Policy</h2>
-<p>Anton Kaliturin, built the "Blacklist blocker" as a free and open source application. This application is provided by Anton Kaliturin at no cost and is intended for use as is.</p>
+<p>Anton Kaliturin, built the "Blacklist Blocker" as a free and open source application. This application is provided by Anton Kaliturin at no cost and is intended for use as is.</p>
 <p>This page is used to inform website visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my application.</p>
 <p>If you choose to use my application, then you agree to the collection and use of information in relation with this policy. The Personal Information that I collect are used for providing and improving the application. I will not use or share your information with anyone except as described in this Privacy Policy.</p>
-<p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at "Blacklist blocker", unless otherwise defined in this Privacy Policy.</p>
+<p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at "Blacklist Blocker", unless otherwise defined in this Privacy Policy.</p>
 
 <p><strong>Information Collection and Use</strong></p>
 <p>For a better experience while using my application, the application may require you to provide with certain personally identifiable information, including but not limited to reading the contacts list, the messages list, the calls log and the phone state. The information that is requested is retained on your device and is not collected by me in any way.</p>
